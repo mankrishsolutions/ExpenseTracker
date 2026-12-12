@@ -31,12 +31,12 @@ const PaymentMediums = ["Cash", "UPI", "Bank / DC", "KiWi"];
    (also give it a colour --a-<ID> in css/app.css).            */
 
 const ACCOUNTS = [
+    { id: "CASH", name: "Cash in hand" },
     { id: "CRHD",   name: "HDFC" },
     { id: "TRHD",   name: "Trupti HDFC" },
+    { id: "KRHD", name: "Krishna HDFC" },
     { id: "TRCASH", name: "Trupti Cash" },
-    { id: "KRHD",   name: "Krishna HDFC" },
     { id: "TRPN",   name: "PNB" },
-    { id: "CASH",   name: "Cash in hand" },
     { id: "CRAX",   name: "Axis" }
 ];
 
